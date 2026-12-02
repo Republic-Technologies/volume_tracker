@@ -34198,5 +34198,41 @@
     "markers": "K",
     "symbol": "DOCT",
     "date": "20261127"
+  },
+  {
+    "time_et": "09:32:29",
+    "exchange": "C",
+    "price": 0.14,
+    "change": null,
+    "volume": 250,
+    "buyer": "36 Latimer",
+    "seller": "7 TD Sec",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261202"
+  },
+  {
+    "time_et": "09:30:00",
+    "exchange": "C",
+    "price": 0.14,
+    "change": null,
+    "volume": 500,
+    "buyer": "1 Anonymous",
+    "seller": "7 TD Sec",
+    "markers": "K",
+    "symbol": "DOCT",
+    "date": "20261202"
+  },
+  {
+    "time_et": "09:30:00",
+    "exchange": "C",
+    "price": 0.14,
+    "change": null,
+    "volume": 500,
+    "buyer": "1 Anonymous",
+    "seller": "79 CIBC",
+    "markers": "K",
+    "symbol": "DOCT",
+    "date": "20261202"
   }
 ]
