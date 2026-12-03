@@ -34234,5 +34234,29 @@
     "markers": "K",
     "symbol": "DOCT",
     "date": "20261202"
+  },
+  {
+    "time_et": "09:30:01",
+    "exchange": "C",
+    "price": 0.13,
+    "change": null,
+    "volume": 300,
+    "buyer": "36 Latimer",
+    "seller": "88 Credential",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261203"
+  },
+  {
+    "time_et": "09:30:00",
+    "exchange": "C",
+    "price": 0.13,
+    "change": null,
+    "volume": 500,
+    "buyer": "84 ITG84",
+    "seller": "88 Credential",
+    "markers": "K",
+    "symbol": "DOCT",
+    "date": "20261203"
   }
 ]
