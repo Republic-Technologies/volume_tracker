@@ -34282,5 +34282,41 @@
     "markers": "E",
     "symbol": "DOCT",
     "date": "20261203"
+  },
+  {
+    "time_et": "15:24:16",
+    "exchange": "C",
+    "price": 0.13,
+    "change": null,
+    "volume": 71,
+    "buyer": "36 Latimer",
+    "seller": "85 Scotia",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261204"
+  },
+  {
+    "time_et": "10:53:54",
+    "exchange": "D",
+    "price": 0.13,
+    "change": 0.11,
+    "volume": 1,
+    "buyer": "1 Anonymous",
+    "seller": "33 Canaccord",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261204"
+  },
+  {
+    "time_et": "09:30:00",
+    "exchange": "D",
+    "price": 0.13,
+    "change": 0.11,
+    "volume": 2,
+    "buyer": "80 National Bank",
+    "seller": "80 National Bank",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261204"
   }
 ]
