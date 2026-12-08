@@ -34342,5 +34342,17 @@
     "markers": "E",
     "symbol": "DOCT",
     "date": "20261207"
+  },
+  {
+    "time_et": "09:51:03",
+    "exchange": "D",
+    "price": 0.125,
+    "change": 0.11,
+    "volume": 266,
+    "buyer": "1 Anonymous",
+    "seller": "2 RBC",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261208"
   }
 ]
