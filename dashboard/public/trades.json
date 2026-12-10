@@ -34378,5 +34378,17 @@
     "markers": "E",
     "symbol": "DOCT",
     "date": "20261209"
+  },
+  {
+    "time_et": "13:54:28",
+    "exchange": "M",
+    "price": 0.125,
+    "change": -0.005,
+    "volume": 200,
+    "buyer": "7 TD Sec",
+    "seller": "7 TD Sec",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261210"
   }
 ]
