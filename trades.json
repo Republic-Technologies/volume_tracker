@@ -34390,5 +34390,17 @@
     "markers": "E",
     "symbol": "DOCT",
     "date": "20261210"
+  },
+  {
+    "time_et": "11:48:39",
+    "exchange": "M",
+    "price": 0.125,
+    "change": -0.005,
+    "volume": 374,
+    "buyer": "1 Anonymous",
+    "seller": "1 Anonymous",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261214"
   }
 ]
