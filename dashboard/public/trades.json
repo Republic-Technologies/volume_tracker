@@ -34402,5 +34402,41 @@
     "markers": "E",
     "symbol": "DOCT",
     "date": "20261214"
+  },
+  {
+    "time_et": "13:54:09",
+    "exchange": "U",
+    "price": 0.125,
+    "change": 0.055,
+    "volume": 194,
+    "buyer": "1 Anonymous",
+    "seller": "7 TD Sec",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261216"
+  },
+  {
+    "time_et": "13:49:09",
+    "exchange": "H",
+    "price": 0.125,
+    "change": null,
+    "volume": 500,
+    "buyer": "57 Interactive",
+    "seller": "1 Anonymous",
+    "markers": "K",
+    "symbol": "DOCT",
+    "date": "20261216"
+  },
+  {
+    "time_et": "13:45:48",
+    "exchange": "H",
+    "price": 0.125,
+    "change": null,
+    "volume": 500,
+    "buyer": "57 Interactive",
+    "seller": "1 Anonymous",
+    "markers": "K",
+    "symbol": "DOCT",
+    "date": "20261216"
   }
 ]
