@@ -34666,5 +34666,41 @@
     "markers": "K",
     "symbol": "DOCT",
     "date": "20261216"
+  },
+  {
+    "time_et": "15:35:03",
+    "exchange": "M",
+    "price": 0.1,
+    "change": -0.025,
+    "volume": 16,
+    "buyer": "7 TD Sec",
+    "seller": "80 National Bank",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261217"
+  },
+  {
+    "time_et": "15:31:47",
+    "exchange": "M",
+    "price": 0.1,
+    "change": -0.025,
+    "volume": 84,
+    "buyer": "7 TD Sec",
+    "seller": "80 National Bank",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261217"
+  },
+  {
+    "time_et": "09:55:43",
+    "exchange": "D",
+    "price": 0.11,
+    "change": 0.115,
+    "volume": 10,
+    "buyer": "80 National Bank",
+    "seller": "80 National Bank",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261217"
   }
 ]
