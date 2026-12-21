@@ -34774,5 +34774,29 @@
     "markers": "E",
     "symbol": "DOCT",
     "date": "20261218"
+  },
+  {
+    "time_et": "15:30:20",
+    "exchange": "D",
+    "price": 0.095,
+    "change": 0.16,
+    "volume": 1,
+    "buyer": "80 National Bank",
+    "seller": "80 National Bank",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261221"
+  },
+  {
+    "time_et": "12:00:02",
+    "exchange": "D",
+    "price": 0.08,
+    "change": 0.16,
+    "volume": 175,
+    "buyer": "1 Anonymous",
+    "seller": "2 RBC",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261221"
   }
 ]
