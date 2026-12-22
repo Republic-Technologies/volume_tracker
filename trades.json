@@ -34942,5 +34942,53 @@
     "markers": "E",
     "symbol": "DOCT",
     "date": "20261221"
+  },
+  {
+    "time_et": "11:02:14",
+    "exchange": "M",
+    "price": 0.08,
+    "change": null,
+    "volume": 47,
+    "buyer": "1 Anonymous",
+    "seller": "14 Virtu ITG",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261222"
+  },
+  {
+    "time_et": "09:49:50",
+    "exchange": "H",
+    "price": 0.08,
+    "change": null,
+    "volume": 1000,
+    "buyer": "84 ITG84",
+    "seller": "1 Anonymous",
+    "markers": "K",
+    "symbol": "DOCT",
+    "date": "20261222"
+  },
+  {
+    "time_et": "09:30:32",
+    "exchange": "M",
+    "price": 0.0875,
+    "change": 0.0075,
+    "volume": 1000,
+    "buyer": "33 Canaccord",
+    "seller": "1 Anonymous",
+    "markers": "",
+    "symbol": "DOCT",
+    "date": "20261222"
+  },
+  {
+    "time_et": "09:30:32",
+    "exchange": "D",
+    "price": 0.095,
+    "change": 0.16,
+    "volume": 990,
+    "buyer": "33 Canaccord",
+    "seller": "1 Anonymous",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261222"
   }
 ]
