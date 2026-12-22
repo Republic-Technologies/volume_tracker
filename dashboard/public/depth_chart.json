@@ -59981,5 +59981,38 @@
     "ask_price": 0.4,
     "bid_size": 10000,
     "ask_size": 11000
+  },
+  {
+    "timestamp": "2026-12-22",
+    "price": 0.085,
+    "volume": 2000,
+    "buyer_broker": "Anonymous",
+    "seller_broker": "Anonymous",
+    "bid_price": 0.085,
+    "ask_price": 0.095,
+    "bid_size": 2000,
+    "ask_size": 3000
+  },
+  {
+    "timestamp": "2026-12-22",
+    "price": 0.08,
+    "volume": 5000,
+    "buyer_broker": "Anonymous",
+    "seller_broker": "CIBC World Markets Inc.",
+    "bid_price": 0.08,
+    "ask_price": 0.095,
+    "bid_size": 5000,
+    "ask_size": 1000
+  },
+  {
+    "timestamp": "2026-12-22",
+    "price": 0.08,
+    "volume": 3000,
+    "buyer_broker": "TD Securities Inc.",
+    "seller_broker": "Anonymous",
+    "bid_price": 0.08,
+    "ask_price": 0.1,
+    "bid_size": 3000,
+    "ask_size": 9000
   }
 ]
