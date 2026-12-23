@@ -35002,5 +35002,17 @@
     "markers": "E",
     "symbol": "DOCT",
     "date": "20261222"
+  },
+  {
+    "time_et": "14:54:13",
+    "exchange": "M",
+    "price": 0.09,
+    "change": 0.01,
+    "volume": 1000,
+    "buyer": "124 Questrade",
+    "seller": "1 Anonymous",
+    "markers": "",
+    "symbol": "DOCT",
+    "date": "20261223"
   }
 ]
