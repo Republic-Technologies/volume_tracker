@@ -35722,5 +35722,17 @@
     "markers": "K",
     "symbol": "DOCT",
     "date": "20261230"
+  },
+  {
+    "time_et": "10:53:30",
+    "exchange": "D",
+    "price": 0.09,
+    "change": 0.175,
+    "volume": 4,
+    "buyer": "80 National Bank",
+    "seller": "80 National Bank",
+    "markers": "E",
+    "symbol": "DOCT",
+    "date": "20261231"
   }
 ]
